@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comando Explorador-X | Painel de Controle</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Arquivo CSS externo -->
+    <link rel="stylesheet" href="css/estilo.css">
+    
+    <!-- Fontes externas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Ícone -->
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3221/3221571.png" type="image/png">
+</head>
+
+<body>
+    <!-- Header - Painel de Comando -->
+    <header class="header-comando">
+        <div class="container">
+            <h1 class="logo-comando"><a href="index.html">&lt;COMANDO&gt; EXPLORADOR-X</a></h1>
+            
+            <!-- Menu Hambúrguer -->
+            <div class="hamburger-menu">
+                <div class="hamburger-icon" id="hamburgerIcon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <nav class="nav-comando" id="mainNav">
+                    <a href="index.html" class="nav-link active">∆ VISÃO GERAL</a>
+                    <a href="missoes.html" class="nav-link">◊ MARCOS HISTÓRICOS</a>
+                    <a href="tecnologia.html" class="nav-link">★ MARTE PROTOCOLOS</a>
+                    <div class="dropdown">
+                        <a href="carreiras.html" class="nav-link dropdown-toggle">⛭ RECRUTAMENTO</a>
+                        <div class="dropdown-content">
+                            <a href="carreiras.html#formacao">Formação</a>
+                            <a href="carreiras.html#oportunidades">Oportunidades</a>
+                            <a href="carreiras.html#formulario">Cadastro</a>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Área Principal - Painel Flutuante -->
+    <main class="main-comando">
+        <div class="container">
+            <div class="content-panel">
+                <section class="modulo-ativo">
+                    <h2 class="titulo-modulo">// MÓDULO 01: A JORNADA INTERPLANETÁRIA</h2>
+                    
+                    <div class="status-console">
+                        <span class="status-text">STATUS: ESTÁVEL. Acesso à Consola de Dados OK.</span>
+                        <a href="missoes.html" class="console-link">ACESSAR MARCOS HISTÓRICOS &gt;</a>
+                    </div>
+
+                    <!-- Grid Layout -->
+                    <div class="grid-modulo">
+                        <!-- Coluna de Conteúdo -->
+                        <div class="coluna-conteudo">
+                            <div class="texto-missao">
+                                <p class="paragrafo-destaque">
+                                    A exploração espacial representa a busca incessante da humanidade pelo conhecimento e pela superação de limites. Desde os primeiros lançamentos de foguetes, o desejo de alcançar as estrelas impulsionou inovações tecnológicas que transformaram a vida na Terra. Esta jornada não é apenas sobre satélites e planetas distantes, mas sobre a própria <strong class="destaque-texto">evolução da nossa civilização</strong>.
+                                </p>
+
+                                <h3 class="subtitulo-analise">&gt; [ANÁLISE DE CAMPO] O Que Buscamos Lá Fora?</h3>
+                                
+                                <p class="paragrafo-normal">
+                                    Nossa exploração visa responder a perguntas fundamentais: Estamos sozinhos no universo? Como a Terra se formou? E como podemos garantir a sobrevivência de nossa espécie em um futuro distante? A vastidão do cosmos oferece um laboratório sem paralelos para a ciência, impulsionando a pesquisa em física, biologia e engenharia.
+                                </p>
+                                
+                                <p class="paragrafo-normal">
+                                    O programa espacial atual, com colaborações internacionais como a Estação Espacial Internacional (ISS), demonstra que a exploração é um esforço coletivo. Para saber mais sobre os desafios de logística, confira o arquivo mestre: <a href="https://www.nasa.gov/" target="_blank" class="link-externo">NASA DATA LINK (EXT)</a>.
+                                </p>
+                            </div>
+
+                            <!-- Elemento SVG Gráfico -->
+                           <div class="svg-container">
+    <svg width="100%" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <!-- Fundo espacial com nebulosa -->
+            <linearGradient id="spaceBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#0a0a2a;stop-opacity:1" />
+                <stop offset="30%" style="stop-color:#0a1128;stop-opacity:1" />
+                <stop offset="70%" style="stop-color:#1a1a3a;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#1c3879;stop-opacity:0.8" />
+            </linearGradient>
+            
+            <!-- Terra - Gradiente realista -->
+            <radialGradient id="terraReal" cx="30%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#4169E1" />  <!-- Azul marinho -->
+                <stop offset="40%" stop-color="#1E90FF" /> <!-- Azul dodger -->
+                <stop offset="60%" stop-color="#228B22" /> <!-- Verde floresta -->
+                <stop offset="85%" stop-color="#8B4513" /> <!-- Marrom -->
+                <stop offset="100%" stop-color="#2F4F4F" /> <!-- Cinza escuro -->
+            </radialGradient>
+            
+            <!-- Lua - Gradiente com crateras -->
+            <radialGradient id="luaReal" cx="40%" cy="40%" r="60%">
+                <stop offset="0%" stop-color="#C0C0C0" />
+                <stop offset="20%" stop-color="#A9A9A9" />
+                <stop offset="40%" stop-color="#808080" />
+                <stop offset="60%" stop-color="#696969" />
+                <stop offset="80%" stop-color="#505050" />
+                <stop offset="100%" stop-color="#363636" />
+            </radialGradient>
+            
+            <!-- Marte - Gradiente vermelho realista -->
+            <radialGradient id="marteReal" cx="40%" cy="40%" r="60%">
+                <stop offset="0%" stop-color="#FF6347" />  <!-- Vermelho tomate -->
+                <stop offset="30%" stop-color="#DC143C" /> <!-- Carmesim -->
+                <stop offset="60%" stop-color="#8B0000" /> <!-- Vermelho escuro -->
+                <stop offset="90%" stop-color="#800000" /> <!-- Maroon -->
+                <stop offset="100%" stop-color="#5D0000" /> <!-- Vermelho quase preto -->
+            </radialGradient>
+            
+            <!-- Efeito de brilho para planetas -->
+            <radialGradient id="planetGlow">
+                <stop offset="0%" stop-color="white" stop-opacity="0.8" />
+                <stop offset="70%" stop-color="white" stop-opacity="0.2" />
+                <stop offset="100%" stop-color="white" stop-opacity="0" />
+            </radialGradient>
+            
+            <!-- Estrelas brilhantes -->
+            <radialGradient id="starTwinkle">
+                <stop offset="0%" stop-color="#FFFFFF" />
+                <stop offset="50%" stop-color="#E6F7FF" />
+                <stop offset="100%" stop-color="#00F3FF" />
+            </radialGradient>
+            
+            <!-- Filtro para brilho suave -->
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur" />
+                <feFlood flood-color="#00f3ff" flood-opacity="0.5" result="color" />
+                <feComposite in="color" in2="blur" operator="in" result="coloredBlur" />
+                <feMerge>
+                    <feMergeNode in="coloredBlur" />
+                    <feMergeNode in="SourceGraphic" />
+                </feMerge>
+            </filter>
+            
+            <!-- Filtro para sombra -->
+            <filter id="dropShadow" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur in="SourceAlpha" stdDeviation="2" result="blur" />
+                <feOffset in="blur" dx="2" dy="2" result="offsetBlur" />
+                <feFlood flood-color="black" flood-opacity="0.3" result="color" />
+                <feComposite in="color" in2="offsetBlur" operator="in" result="shadow" />
+                <feMerge>
+                    <feMergeNode in="shadow" />
+                    <feMergeNode in="SourceGraphic" />
+                </feMerge>
+            </filter>
+            
+            <!-- Padrões de texturas -->
+            <pattern id="cloudPattern" patternUnits="userSpaceOnUse" width="20" height="20" patternTransform="rotate(30)">
+                <circle cx="10" cy="10" r="6" fill="white" fill-opacity="0.3" />
+                <circle cx="15" cy="5" r="4" fill="white" fill-opacity="0.4" />
+            </pattern>
+            
+            <pattern id="craterPattern" patternUnits="userSpaceOnUse" width="15" height="15">
+                <circle cx="7" cy="7" r="3" fill="black" fill-opacity="0.2" />
+                <circle cx="12" cy="12" r="2" fill="black" fill-opacity="0.3" />
+            </pattern>
+            
+            <pattern id="dustPattern" patternUnits="userSpaceOnUse" width="10" height="10">
+                <circle cx="5" cy="5" r="0.5" fill="#8B0000" fill-opacity="0.6" />
+                <circle cx="8" cy="2" r="0.3" fill="#A52A2A" fill-opacity="0.4" />
+            </pattern>
+            
+        </defs>
+        
+        <!-- Fundo espacial com estrelas -->
+        <rect x="0" y="0" width="400" height="200" fill="url(#spaceBg)" />
+        
+        <!-- Estrelas de fundo -->
+        <g class="stars">
+            <circle cx="50" cy="30" r="1.2" fill="url(#starTwinkle)">
+                <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite" />
+            </circle>
+            <circle cx="120" cy="50" r="0.8" fill="url(#starTwinkle)">
+                <animate attributeName="opacity" values="0.5;1;0.5" dur="1.5s" repeatCount="indefinite" />
+            </circle>
+            <circle cx="250" cy="30" r="1" fill="url(#starTwinkle)">
+                <animate attributeName="opacity" values="0.4;0.9;0.4" dur="3s" repeatCount="indefinite" />
+            </circle>
+            <circle cx="350" cy="40" r="1.5" fill="url(#starTwinkle)">
+                <animate attributeName="opacity" values="0.6;1;0.6" dur="2.5s" repeatCount="indefinite" />
+            </circle>
+            <circle cx="180" cy="170" r="1.2" fill="url(#starTwinkle)">
+                <animate attributeName="opacity" values="0.3;0.8;0.3" dur="4s" repeatCount="indefinite" />
+            </circle>
+            <circle cx="300" cy="180" r="0.9" fill="url(#starTwinkle)">
+                <animate attributeName="opacity" values="0.5;1;0.5" dur="3.5s" repeatCount="indefinite" />
+            </circle>
+        </g>
+        
+        <!-- Órbita/Trajetória com efeito de movimento -->
+        <path d="M 100 100 L 200 100 L 300 100" stroke="#00f3ff" stroke-width="1.5" fill="none" stroke-dasharray="5,5" opacity="0.6">
+            <animate attributeName="stroke-dashoffset" values="0;10" dur="1s" repeatCount="indefinite" />
+        </path>
+        
+        <!-- TERRA - Planeta realista -->
+        <g filter="url(#dropShadow)">
+            <circle cx="100" cy="100" r="32" fill="url(#terraReal)" stroke="#1E90FF" stroke-width="1" />
+            <!-- Atmosfera -->
+            <circle cx="100" cy="100" r="36" fill="none" stroke="#87CEEB" stroke-width="1.5" stroke-opacity="0.3">
+                <animate attributeName="r" values="36;38;36" dur="4s" repeatCount="indefinite" />
+            </circle>
+            <!-- Nuvens -->
+            <circle cx="100" cy="100" r="30" fill="url(#cloudPattern)" opacity="0.4" />
+            <!-- Brilho -->
+            <circle cx="85" cy="85" r="8" fill="url(#planetGlow)" opacity="0.3" />
+            <animateTransform attributeName="transform" type="rotate" from="0 100 100" to="360 100 100" dur="40s" repeatCount="indefinite" />
+        </g>
+        
+        <!-- LUA - Com crateras realistas -->
+        <g filter="url(#dropShadow)">
+            <circle cx="200" cy="100" r="22" fill="url(#luaReal)" stroke="#C0C0C0" stroke-width="1" />
+            <!-- Crateras -->
+            <circle cx="200" cy="100" r="20" fill="url(#craterPattern)" opacity="0.3" />
+            <!-- Detalhes de crateras grandes -->
+            <circle cx="185" cy="90" r="3" fill="#505050" opacity="0.4" />
+            <circle cx="210" cy="110" r="4" fill="#363636" opacity="0.5" />
+            <circle cx="195" cy="115" r="2" fill="#696969" opacity="0.3" />
+            <!-- Brilho -->
+            <circle cx="185" cy="85" r="5" fill="url(#planetGlow)" opacity="0.2" />
+            <animateTransform attributeName="transform" type="rotate" from="0 200 100" to="360 200 100" dur="60s" repeatCount="indefinite" />
+        </g>
+        
+        <!-- MARTE - Planeta vermelho com detalhes -->
+        <g filter="url(#dropShadow)">
+            <circle cx="300" cy="100" r="18" fill="url(#marteReal)" stroke="#8B0000" stroke-width="1" />
+            <!-- Poeira marciana -->
+            <circle cx="300" cy="100" r="16" fill="url(#dustPattern)" opacity="0.4" />
+            <!-- Detalhes da superfície -->
+            <ellipse cx="290" cy="95" rx="4" ry="2" fill="#A52A2A" opacity="0.6" transform="rotate(-20 290 95)" />
+            <ellipse cx="310" cy="105" rx="3" ry="1.5" fill="#8B0000" opacity="0.7" transform="rotate(30 310 105)" />
+            <!-- Brilho -->
+            <circle cx="285" cy="85" r="4" fill="url(#planetGlow)" opacity="0.2" />
+            <animate attributeName="cy" values="100;102;100" dur="5s" repeatCount="indefinite" />
+        </g>
+        
+        <!-- Nave espacial viajando -->
+        <g filter="url(#glow)">
+            <path d="M 0 0 L 5 -8 L 10 0 L 8 4 L 2 4 Z" fill="#00F3FF" stroke="#00A8FF" stroke-width="0.5">
+                <animateTransform attributeName="transform" type="translate" values="90,100; 190,100; 290,100" dur="6s" repeatCount="indefinite" />
+            </path>
+        </g>
+        
+        <!-- Anéis de órbitas -->
+        <circle cx="100" cy="100" r="45" fill="none" stroke="#00f3ff" stroke-width="0.5" stroke-opacity="0.2" stroke-dasharray="2,2" />
+        <circle cx="200" cy="100" r="45" fill="none" stroke="#00f3ff" stroke-width="0.5" stroke-opacity="0.2" stroke-dasharray="2,2" />
+        <circle cx="300" cy="100" r="45" fill="none" stroke="#00f3ff" stroke-width="0.5" stroke-opacity="0.2" stroke-dasharray="2,2" />
+        
+        <!-- Textos estilizados -->
+        <text x="100" y="150" text-anchor="middle" fill="#00F3FF" font-family="Orbitron, sans-serif" font-size="14" font-weight="bold" filter="url(#glow)">
+            TERRA
+            <animate attributeName="opacity" values="0.7;1;0.7" dur="3s" repeatCount="indefinite" />
+        </text>
+        
+        <text x="200" y="150" text-anchor="middle" fill="#C0C0C0" font-family="Orbitron, sans-serif" font-size="14" font-weight="bold">
+            LUA
+            <animate attributeName="opacity" values="0.7;1;0.7" dur="4s" repeatCount="indefinite" />
+        </text>
+        
+        <text x="300" y="150" text-anchor="middle" fill="#FF6347" font-family="Orbitron, sans-serif" font-size="14" font-weight="bold">
+            MARTE
+            <animate attributeName="opacity" values="0.7;1;0.7" dur="3.5s" repeatCount="indefinite" />
+        </text>
+        
+        <!-- Nebulosas ou nuvens espaciais -->
+        <ellipse cx="250" cy="50" rx="40" ry="10" fill="#1c3879" opacity="0.3" />
+        <ellipse cx="150" cy="160" rx="30" ry="8" fill="#0a1128" opacity="0.4" />
+        
+    </svg>
+</div>
+
+                            <!-- Carousel de Imagens Bootstrap -->
+                            <div id="carouselEspacial" class="carousel slide" data-bs-ride="carousel">
+                                <div class="carousel-indicators">
+                                    <button type="button" data-bs-target="#carouselEspacial" data-bs-slide-to="0" class="active"></button>
+                                    <button type="button" data-bs-target="#carouselEspacial" data-bs-slide-to="1"></button>
+                                    <button type="button" data-bs-target="#carouselEspacial" data-bs-slide-to="2"></button>
+                                </div>
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <img src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" class="d-block w-100" alt="Terra vista do espaço">
+                                        <div class="carousel-caption">
+                                            <h5>Planeta Terra</h5>
+                                            <p>Nosso lar visto do espaço</p>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="https://images.unsplash.com/photo-1446776877081-d282a0f896e2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" class="d-block w-100" alt="Estação Espacial Internacional">
+                                        <div class="carousel-caption">
+                                            <h5>Estação Espacial Internacional</h5>
+                                            <p>Laboratório orbital da humanidade</p>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" class="d-block w-100" alt="Lançamento de foguete">
+                                        <div class="carousel-caption">
+                                            <h5>Lançamento Espacial</h5>
+                                            <p>Rumo às estrelas</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#carouselEspacial" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon"></span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#carouselEspacial" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon"></span>
+                                </button>
+                            </div>
+
+                          <!-- Vídeo do YouTube CORRIGIDO -->
+<div class="video-container">
+    <h3 class="subtitulo-analise">&gt; [TRANSMISSÃO] Documentário da NASA</h3>
+    
+    <div class="video-player-container">
+        <div class="video-wrapper">
+            <iframe 
+                id="youtubeVideo"
+                width="100%" 
+                height="400" 
+                src="https://www.youtube.com/embed/fO9e9jnhYK8?rel=0&modestbranding=1" 
+                title="Exploração Espacial - NASA" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </div>
+        
+        <div class="video-fallback" id="videoFallback" style="display: none;">
+            <div class="fallback-content">
+                <h4>🚨 TRANSMISSÃO INTERROMPIDA</h4>
+                <p>Para assistir ao conteúdo, acesse:</p>
+                <a href="https://www.youtube.com/watch?v=fO9e9jnhYK8" target="_blank" class="botao-comando">
+                    ▶ ASSISTIR NO YOUTUBE
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+                            <!-- Iframe com propaganda -->
+                            <div class="iframe-container">
+                                <h3 class="subtitulo-analise">&gt; [PATROCINADOR] Tecnologias do Futuro</h3>
+                                <iframe src="propaganda.html" width="100%" height="300" frameborder="0" scrolling="no"></iframe>
+                            </div>
+
+                            <!-- Botão de Ação -->
+                            <div class="acao-container">
+                                <a href="tecnologia.html" class="botao-comando glow-button">
+                                    ATIVAR: ROTA MARTE (ACESSAR PROTOCOLOS FUTUROS)
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Coluna de Imagem -->
+                        <div class="coluna-imagem">
+                            <h4 class="titulo-satelite">SATÉLITE NATURAL: LUA</h4>
+                            
+                            <img src="https://images.unsplash.com/photo-1522030299830-16b8d3d049fe?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
+                                 alt="Imagem da Lua, próxima base de exploração" 
+                                 class="imagem-destaque">
+                                
+                            <p class="legenda-imagem">Próxima Parada: Órbita Lunar. Status: PRONTO.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer - Status -->
+    <footer class="footer-comando">
+        <div class="container">
+            <p class="status-transmissao">&copy; 2025 TERMINAL CÓSMICO. CÓDIGO DE ACESSO: 3221.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- JavaScript personalizado -->
+    <script src="js/index.js"></script>
+</body>
+</html>
